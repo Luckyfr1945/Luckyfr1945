@@ -3,7 +3,7 @@
 🎓 SMK Student - Computer & Network Engineering (TJKT)  
 📍 Indonesia  
 
-[Ki-kernel](#main-project-ki-kernel) · [Skills](#skills) · [Projects](#other-projects) · [Stats](#-github-stats) · [Contact](#contact)
+[Ki-kernel](#main-project-ki-kernel) · [AERA Recovery](#aera-recovery-for-poco-f4) · [Skills](#skills) · [Projects](#other-projects) · [Stats](#-github-stats) · [Contact](#contact)
 
 ---
 
@@ -13,7 +13,7 @@ I am a vocational high school student who enjoys building and experimenting with
 
 I like learning by doing, creating real projects, and improving my technical skills step by step.
 
-Lately most of my time goes into building custom kernels for Xiaomi phones, and fixing whatever breaks along the way (usually bootloops).
+Lately most of my time goes into building custom kernels and recovery for Xiaomi phones, and fixing whatever breaks along the way (usually bootloops).
 
 ---
 
@@ -42,6 +42,17 @@ Updates and bug reports: [Telegram channel](https://t.me/+i7NfuXZA6mZjOWJl)
 
 ---
 
+## AERA Recovery for POCO F4
+
+I'm also working on an unofficial [AERA Recovery](https://aera-recovery.com/) build for the POCO F4 / Redmi K40S (munch).
+
+Device tree: [android_device_xiaomi_munch-AERA](https://github.com/Luckyfr1945/android_device_xiaomi_munch-AERA)
+
+> [!WARNING]
+> Unofficial build. Flash at your own risk and keep a backup of your current recovery setup.
+
+---
+
 ## Skills
 
 **Programming:** C, Python, HTML, CSS, JavaScript  
@@ -63,7 +74,7 @@ Check my repositories to see more.
 
 ## Currently
 
-- Working on: Ki-kernel updates
+- Working on: Ki-kernel updates and AERA Recovery for munch
 - Learning: Linux kernel, C, and how Android boots
 - Want to try: more devices, more ROM support
 
@@ -96,7 +107,7 @@ Check my repositories to see more.
 GitHub: https://github.com/Luckyfr1945  
 Telegram: https://t.me/+i7NfuXZA6mZjOWJl
 
-Found a bug in my kernel? Open an issue or tell me on Telegram.
+Found a bug in my kernel or recovery? Open an issue or tell me on Telegram.
 
 ---
 
